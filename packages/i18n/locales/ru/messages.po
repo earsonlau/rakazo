@@ -7717,7 +7717,7 @@ msgstr "Создать копию"
 
 #: apps/web/src/pages/shell/bots/custom-avatars-option.tsx
 msgid "Make a matching set of profile pictures for every other bot in this space. Ask me what style I'd like first. Then make one picture per bot, all at once, and show me the set. Once I'm happy, set each one as that bot's picture. Keep them here so I can swap one later."
-msgstr "Создай единый по стилю набор изображений профиля для всех остальных ботов в этом пространстве. Сначала спроси меня, какой стиль мне нравится. Затем сразу создай по одному изображению для каждого бота и покажи мне весь набор. Когда всё устроит, установи каждое из них как фото соответствующего бота. Сохрани их здесь, чтобы позже можно было заменить любое."
+msgstr "Создай единый по стилю набор изображений профиля для всех остальных ботов в этом пространстве. Сначала спроси меня, какой стиль мне нравится. Затем сразу создай по одному изображению для каждого бота и покажи мне весь набор. Когда мне всё понравится, установи каждое из них как фото соответствующего бота. Сохрани их здесь, чтобы позже можно было заменить любое."
 
 #: apps/mobile/app/(settings)/organization/members.tsx
 #: apps/web/src/components/spaces/OrganizationMembersSettings.tsx

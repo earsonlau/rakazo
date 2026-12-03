@@ -3160,7 +3160,7 @@ msgstr "コメントの操作"
 
 #: apps/web/src/pages/shell/composer/composer-quotes.tsx
 msgid "Comment on: {excerpt}"
-msgstr "次へのコメント: {excerpt}"
+msgstr "{excerpt} へのコメント"
 
 #: apps/mobile/app/page-review.tsx
 #: apps/web/src/components/pages/PageReviewHost.tsx
@@ -7717,7 +7717,7 @@ msgstr "コピーを作成"
 
 #: apps/web/src/pages/shell/bots/custom-avatars-option.tsx
 msgid "Make a matching set of profile pictures for every other bot in this space. Ask me what style I'd like first. Then make one picture per bot, all at once, and show me the set. Once I'm happy, set each one as that bot's picture. Keep them here so I can swap one later."
-msgstr "このスペースにいる他のすべてのボット向けに、統一感のあるプロフィール画像のセットを作成してください。まず希望のスタイルを私に尋ねてください。その後、ボットごとに1枚ずつ一度に画像を作成し、セットとして見せてください。問題なければ、それぞれを各ボットの画像に設定してください。あとで差し替えられるよう、ここにも残しておいてください。"
+msgstr "このスペースにいる他のすべてのボット向けに、統一感のあるプロフィール画像のセットを作成してください。まず希望のスタイルを私に尋ねてください。その後、ボットごとに1枚ずつ一度に画像を作成し、セットとして見せてください。私が満足したら、それぞれを各ボットの画像に設定してください。あとで差し替えられるよう、ここにも残しておいてください。"
 
 #: apps/mobile/app/(settings)/organization/members.tsx
 #: apps/web/src/components/spaces/OrganizationMembersSettings.tsx

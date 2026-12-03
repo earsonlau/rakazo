@@ -3160,7 +3160,7 @@ msgstr "댓글 작업"
 
 #: apps/web/src/pages/shell/composer/composer-quotes.tsx
 msgid "Comment on: {excerpt}"
-msgstr "다음에 대한 댓글: {excerpt}"
+msgstr "{excerpt}에 대한 댓글"
 
 #: apps/mobile/app/page-review.tsx
 #: apps/web/src/components/pages/PageReviewHost.tsx
@@ -7717,7 +7717,7 @@ msgstr "사본 만들기"
 
 #: apps/web/src/pages/shell/bots/custom-avatars-option.tsx
 msgid "Make a matching set of profile pictures for every other bot in this space. Ask me what style I'd like first. Then make one picture per bot, all at once, and show me the set. Once I'm happy, set each one as that bot's picture. Keep them here so I can swap one later."
-msgstr "이 스페이스의 다른 모든 봇을 위해 서로 어울리는 프로필 사진 세트를 만들어 주세요. 먼저 어떤 스타일을 원하는지 물어봐 주세요. 그런 다음 봇마다 한 장씩 한꺼번에 이미지를 만들어 세트로 보여 주세요. 마음에 들면 각 이미지를 해당 봇의 사진으로 설정해 주세요. 나중에 바꿀 수 있도록 여기에 보관해 두세요."
+msgstr "이 스페이스의 다른 모든 봇을 위해 서로 어울리는 프로필 사진 세트를 만들어 주세요. 먼저 어떤 스타일을 원하는지 물어봐 주세요. 그런 다음 봇마다 한 장씩 한꺼번에 이미지를 만들어 세트로 보여 주세요. 제가 만족하면 각 이미지를 해당 봇의 사진으로 설정해 주세요. 나중에 바꿀 수 있도록 여기에 보관해 두세요."
 
 #: apps/mobile/app/(settings)/organization/members.tsx
 #: apps/web/src/components/spaces/OrganizationMembersSettings.tsx
